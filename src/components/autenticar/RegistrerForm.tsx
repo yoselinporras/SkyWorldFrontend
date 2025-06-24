@@ -10,15 +10,7 @@ interface RegisterFormProps {
     onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
 }
 
-const RegisterForm: React.FC<RegisterFormProps> = ({
-    nombre,
-    correo,
-    contrasena,
-    onNombreChange,
-    onCorreoChange,
-    onContrasenaChange,
-    onSubmit
-}) => (
+const RegisterForm = ({ nombre, correo, contrasena, onNombreChange, onCorreoChange, onContrasenaChange, onSubmit }: RegisterFormProps) => (
     <form onSubmit={onSubmit} className="space-y-4">
         <div>
             <label className="block text-sm font-medium text-gray-700">Nombre:</label>

@@ -6,7 +6,7 @@ interface OtpFormProps {
     onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
 }
 
-const OtpForm: React.FC<OtpFormProps> = ({ otpCode, onOtpChange, onSubmit }) => (
+const OtpForm = ({ otpCode, onOtpChange, onSubmit }: OtpFormProps) => (
     <form onSubmit={onSubmit} className="space-y-4">
         <div>
             <label className="block text-sm font-medium text-gray-700">Código OTP:</label>
