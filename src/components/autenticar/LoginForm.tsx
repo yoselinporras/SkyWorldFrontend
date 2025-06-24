@@ -8,13 +8,7 @@ interface LoginFormProps {
     onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
 }
 
-const LoginForm: React.FC<LoginFormProps> = ({
-    correo,
-    contrasena,
-    onCorreoChange,
-    onContrasenaChange,
-    onSubmit
-}) => (
+export const LoginForm = ({ correo, contrasena, onCorreoChange, onContrasenaChange, onSubmit }: LoginFormProps) => (
     <form onSubmit={onSubmit} className="space-y-4">
         <div>
             <label className="block text-sm font-medium text-gray-700">Correo:</label>
