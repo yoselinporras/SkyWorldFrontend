@@ -1,0 +1,9 @@
+{
+  "title": "Registro",
+  "goToLogin": "¿Ya tienes cuenta? Inicia sesión aquí",
+  "goToLoginQR": "Ir a Login",
+  "name": "Nombre",
+  "email": "Correo",
+  "password": "Contraseña",
+  "submit": "Registrar"
+}
