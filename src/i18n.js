@@ -9,7 +9,7 @@ i18n
   .use(initReactI18next)
   .init({
     fallbackLng: 'en',
-    ns: ['login','register','otp',"loginMessages"],
+    ns: ['login','register','otp',"loginMessages","hoockRegistrer"],
     defaultNS: 'register',
     backend: {
       loadPath: '/locales/{{lng}}/{{ns}}.json'

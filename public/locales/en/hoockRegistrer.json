@@ -1,0 +1,6 @@
+{
+    "registering": "Registering...",
+    "success": "Registration successful. Scan the QR.",
+    "error": "Error during registration.",
+    "unexpected": "An unexpected error occurred while registering."
+}
