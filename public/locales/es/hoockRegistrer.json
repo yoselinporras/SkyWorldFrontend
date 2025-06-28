@@ -1,0 +1,6 @@
+{
+    "registering": "Registrando...",
+    "success": "Registro exitoso. Escanea el QR.",
+    "error": "Error al registrar:",
+    "unexpected": "Ocurrió un error inesperado al registrar."
+}
