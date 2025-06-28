@@ -8,8 +8,8 @@ i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
-    fallbackLng: 'es',
-    ns: ['login','register','otp'],
+    fallbackLng: 'en',
+    ns: ['login','register','otp',"loginMessages"],
     defaultNS: 'register',
     backend: {
       loadPath: '/locales/{{lng}}/{{ns}}.json'

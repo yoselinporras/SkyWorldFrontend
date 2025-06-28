@@ -1,35 +1,37 @@
 import { useState } from "react";
 import { useNavigate } from "react-router";
 import { login, verifyOtp } from "../services/authService";
+import { useTranslation } from "react-i18next";
 
 export const useLogin = () => {
     const [token, setToken] = useState<string>("");
     const [mensaje, setMensaje] = useState<string>("");
     const [mostrarOtp, setMostrarOtp] = useState<boolean>(false);
     const navigate = useNavigate();
+    const {t}=useTranslation("loginMessages");
 
     const handleLogin = async (correo: string, contrasena: string) => {
-        setMensaje("Iniciando sesión...");
+        setMensaje(t("starting"));
         try {
             const res = await login(correo, contrasena);
             setToken(res.tempToken); // Guarda en el estado
             localStorage.setItem("token", res.tempToken); // Guarda en localStorage para uso posterior
             setMostrarOtp(true); // Muestra el form de OTP
-            setMensaje("Ingresa el OTP generado en tu app");
+            setMensaje(t("enterOtp"));
         } catch (err) {
             console.error(err);
-            setMensaje("Error en el login");
+            setMensaje(t("loginError"));
         }
     };
 
     const handleVerifyOtp = async (otpCode: string) => {
         try {
             await verifyOtp(token, otpCode);
-            setMensaje("Login exitoso. Redirigiendo...");
+            setMensaje(t("loginSuccess"));
             navigate("/home"); // Redirige al Home
         } catch (err) {
             console.error(err);
-            setMensaje("OTP inválido");
+            setMensaje(t("invalidOtp"));
         }
     };
 
