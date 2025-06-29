@@ -1,0 +1,7 @@
+{
+  "originAirport": "Aeropuerto origen",
+  "destination": "Destino",
+  "departureUTC": "Horario UTC aeropuerto",
+  "departureLocal": "Horario en tu zona",
+  "buyTicket": "Comprar tiquete"
+}
