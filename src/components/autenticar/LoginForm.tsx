@@ -19,9 +19,9 @@ const LoginForm = ({
   const { t } = useTranslation("login");
 
   return (
-    <form onSubmit={onSubmit} className="space-y-4 max-w-md mx-auto p-4 border rounded-lg shadow">
+    <form onSubmit={onSubmit} className="space-y-5 text-left">
       <div>
-        <label className="block text-sm font-medium text-gray-700">
+        <label className="block text-sm font-semibold text-blue-900 mb-1">
           {t("email")}:
         </label>
         <input
@@ -29,12 +29,12 @@ const LoginForm = ({
           value={correo}
           onChange={(e) => onCorreoChange(e.target.value)}
           required
-          className="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500"
+          className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-gray-700">
+        <label className="block text-sm font-semibold text-blue-900 mb-1">
           {t("password")}:
         </label>
         <input
@@ -42,13 +42,13 @@ const LoginForm = ({
           value={contrasena}
           onChange={(e) => onContrasenaChange(e.target.value)}
           required
-          className="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500"
+          className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
       </div>
 
       <button
         type="submit"
-        className="w-full rounded-lg bg-indigo-600 p-2 text-white hover:bg-indigo-700"
+        className="w-full bg-blue-900 hover:bg-orange-500 transition-colors duration-300 text-white font-bold py-2 px-4 rounded-lg shadow"
       >
         {t("submit")}
       </button>
