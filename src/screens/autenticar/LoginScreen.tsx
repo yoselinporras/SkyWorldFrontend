@@ -2,7 +2,9 @@ import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
 import LoginForm from "../../components/autenticar/LoginForm";
 import OtpForm from "../../components/autenticar/OtpForm";
-import { useLogin } from "../../hooks/useLogin"; // Asegúrate de que esta ruta sea correcta
+import { useLogin } from "../../hooks/useLogin";
+import logo from "../../assets/logoLetras.png";
+import fondo from "../../assets/fondo2.jpg";
 
 export const LoginScreen = () => {
     const [correo, setCorreo] = useState<string>("");
@@ -27,25 +29,32 @@ export const LoginScreen = () => {
     };
 
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
+        <div className="min-h-screen flex items-center justify-center h-screen w-screen overflow-hidden relative bg-cover bg-center" style={{ backgroundImage: `url(${fondo})` }}>
             <div className="fixed top-4 right-4 flex gap-2 z-50">
                 <button
                     onClick={() => changeLanguage("es")}
-                    className={`px-3 py-1 rounded text-sm ${i18n.language === "es" ? "bg-indigo-600 text-white" : "bg-gray-200"
+                    className={`px-3 py-1 rounded text-sm font-semibold transition ${i18n.language === "es"
+                        ? "bg-blue-900 text-white"
+                        : "bg-white text-blue-900 border border-blue-900"
                         }`}
                 >
                     Español
                 </button>
                 <button
                     onClick={() => changeLanguage("en")}
-                    className={`px-3 py-1 rounded text-sm ${i18n.language === "en" ? "bg-indigo-600 text-white" : "bg-gray-200"
+                    className={`px-3 py-1 rounded text-sm font-semibold transition ${i18n.language === "en"
+                        ? "bg-blue-900 text-white"
+                        : "bg-white text-blue-900 border border-blue-900"
                         }`}
                 >
                     English
                 </button>
             </div>
-            <div className="w-full max-w-md rounded-lg bg-white p-6 shadow-lg space-y-4 text-center">
-                <h2 className="text-2xl font-bold">{t("title")}</h2>
+            <div className="w-full max-w-md p-6 sm:p-8 rounded-2xl shadow-2xl space-y-5 text-center relative z-10 bg-white/10 backdrop-blur-lg">
+                <div className="flex justify-center mb-4">
+                    <img src={logo} alt="Logo" className="h-[120px] w-auto" />
+                </div>
+                <h2 className="text-2xl sm:text-3xl font-bold text-blue-900 mb-2">{t("title")}</h2>
                 {!mostrarOtp ? (
                     <LoginForm
                         correo={correo}
