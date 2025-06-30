@@ -1,16 +1,37 @@
-export const registrarCompra = async (usuarioId: string, vueloId: string) => {
-    const response = await fetch("http://localhost:3000/compras", {
-        method: "POST",
+const COMPRAS_URL = "http://localhost:3000/compras";
+
+interface CompraPayload {
+    usuarioId: string;
+    vueloId: string;
+}
+
+async function fetchJson<T>(url: string, token: string | null, options?: RequestInit): Promise<T> {
+    const res = await fetch(url, {
+        ...options,
         headers: {
             "Content-Type": "application/json",
+            ...(token ? { Authorization: `Bearer ${token}` } : {}),
+            ...options?.headers,
         },
-        body: JSON.stringify({ usuarioId, vueloId }),
     });
 
-    if (!response.ok) {
-        const error = await response.json();
-        throw new Error(error.message || "Error al registrar la compra");
+    if (!res.ok) {
+        const errorData = await res.json().catch(() => ({}));
+        throw new Error(errorData.message || "Error en la solicitud");
     }
+    return res.json();
+}
 
-    return response.json(); // { mensaje: "...", ... }
+// Registrar una compra
+export const registrarCompra = async (
+    usuarioId: string,
+    vueloId: string,
+    token: string | null
+): Promise<{ mensaje: string }> => {
+    const payload: CompraPayload = { usuarioId, vueloId };
+
+    return fetchJson<{ mensaje: string }>(COMPRAS_URL, token, {
+        method: "POST",
+        body: JSON.stringify(payload),
+    });
 };

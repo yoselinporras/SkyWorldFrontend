@@ -1,28 +1,16 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { VueloCard } from "../../components/home/VueloCard";
 import { ZonaHorariaSelect } from "../../components/shared/ZonaHorariaSelect";
-import type { Vuelo } from "../../interfaces/vuelo";
-import { registrarCompra } from "../../services/compraService";
 import { useUsuario } from "../../hooks/useUsuario";
 import { useVuelos } from "../../hooks/useVuelos";
+import { useCompras } from "../../hooks/useCompras";
 
 const HomeScreen = () => {
     const { usuario, loadingUsuario } = useUsuario();
     const { vuelos, loadingVuelos } = useVuelos();
     const [zonaUsuario, setZonaUsuario] = useState("America/Costa_Rica");
+    const {compras, loadingCompra,errorCompra, mensajeExito}=useCompras();
 
-
-
-    const handleComprar = async (vuelo: Vuelo) => {
-        try {
-            //if (!correo) throw new Error("Correo no disponible en localStorage");
-            //const usuario = await obtenerUsuarioPorCorreo(correo);
-            //await registrarCompra(usuario._id, vuelo._id);
-            //alert("Compra realizada con éxito");
-        } catch (error) {
-            alert("Error al comprar: " + (error as Error).message);
-        }
-    };
 
     return (
         <div className="p-6 max-w-5xl mx-auto">
@@ -41,9 +29,12 @@ const HomeScreen = () => {
                 <p>No hay vuelos disponibles.</p>
             ) : (
                 vuelos.map((vuelo) => (
-                    <VueloCard key={vuelo._id} vuelo={vuelo} zonaUsuario={zonaUsuario} onComprar={handleComprar} />
+                    <VueloCard key={vuelo._id} vuelo={vuelo} zonaUsuario={zonaUsuario} onComprar={()=>compras(usuario?._id!, vuelo._id)} />
                 ))
             )}
+             {loadingCompra && <p className="text-blue-500 text-center mt-4">Procesando compra...</p>}
+            {errorCompra && <p className="text-red-500 text-center mt-4">{errorCompra}</p>}
+            {mensajeExito && <p className="text-green-600 text-center mt-4">{mensajeExito}</p>}
         </div>
     );
 };
