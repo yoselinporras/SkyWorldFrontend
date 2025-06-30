@@ -1,3 +1,5 @@
+import type { Usuario } from "../interfaces/Usuario";
+
 const API_URL = "http://localhost:3000/users";
 
 // Interfaces de las respuestas
@@ -70,3 +72,14 @@ export const verifyOtp = async (
         body: JSON.stringify({ tempToken, otpCode }),
     });
 };
+
+export const getUsuarioPorCorreo = async (correo: string): Promise<Usuario> => {
+    const res = await fetch(`${API_URL}/${encodeURIComponent(correo)}`);
+    if (!res.ok) {
+        const errorData = await res.json().catch(() => ({}));
+        throw new Error(errorData.message || "No se pudo obtener el usuario");
+    }
+    return res.json();
+};
+
+
