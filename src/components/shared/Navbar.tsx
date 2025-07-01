@@ -7,7 +7,7 @@ import { LogOut } from "lucide-react";
 const Navbar = () => {
   const navigate = useNavigate();
   const { cerrarSesion } = useCerrarSesion();
-  const { i18n } = useTranslation();
+  const { t,i18n } = useTranslation("navbar");
 
   const changeLanguage = (lng: string) => {
     i18n.changeLanguage(lng);
@@ -22,13 +22,13 @@ const Navbar = () => {
           onClick={() => navigate("/home")}
           className="text-blue-900 font-semibold hover:text-blue-700 transition"
         >
-          Comprar
+          {t("buy")}
         </button>
         <button
           onClick={() => navigate("/acerca")}
           className="text-blue-900 font-semibold hover:text-blue-700 transition"
         >
-          Mis vuelos
+          {t("myFlights")}
         </button>
       </div>
 
@@ -41,7 +41,7 @@ const Navbar = () => {
             : "bg-white text-blue-900 border border-blue-900"
             }`}
         >
-          Español
+          {t("spanish")}
         </button>
         <button
           onClick={() => changeLanguage("en")}
@@ -50,7 +50,7 @@ const Navbar = () => {
             : "bg-white text-blue-900 border border-blue-900"
             }`}
         >
-          English
+          {t("english")}
         </button>
         <button
           onClick={cerrarSesion}
