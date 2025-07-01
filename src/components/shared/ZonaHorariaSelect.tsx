@@ -1,3 +1,5 @@
+import { useTranslation } from "react-i18next";
+
 interface Props {
     zonaSeleccionada: string;
     onChange: (zona: string) => void;
@@ -28,11 +30,11 @@ interface Props {
 }
 
 export const ZonaHorariaSelect = ({ zonaSeleccionada, onChange }: Props) => {
+    const { t } = useTranslation("homeScreen");
+
     return (
-        <div className="mb-6">
-            <label className="block text-blue-900 font-semibold mb-2 text-sm">
-                Elige tu zona horaria actual:
-            </label>
+        <div className="mb-4">
+            <label className="block font-semibold mb-1">{t("userTimezone")}</label>
             <select
                 value={zonaSeleccionada}
                 onChange={(e) => onChange(e.target.value)}

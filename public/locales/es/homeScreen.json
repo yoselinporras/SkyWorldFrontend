@@ -1,0 +1,8 @@
+{
+  "loading": "Cargando...",
+  "welcome": "Bienvenida",
+  "availableFlights": "Vuelos disponibles",
+  "processingPurchase": "Procesando compra",
+  "noFlightsAvailable": "No hay vuelos disponibles",
+  "userTimezone": "Zona horaria del usuario:"
+}
