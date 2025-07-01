@@ -1,3 +1,5 @@
+import type { Compra } from "../interfaces/Compra";
+
 const COMPRAS_URL = "http://localhost:3000/compras";
 
 interface CompraPayload {
@@ -34,4 +36,13 @@ export const registrarCompra = async (
         method: "POST",
         body: JSON.stringify(payload),
     });
+};
+
+
+export const getComprasPorUsuario = async (
+    usuarioId: string,
+    token: string | null
+): Promise<Compra[]> => {
+    const url = `${COMPRAS_URL}/usuario/${usuarioId}`;
+    return fetchJson<Compra[]>(url, token);
 };

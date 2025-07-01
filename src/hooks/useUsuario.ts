@@ -22,8 +22,6 @@ export const useUsuario = () => {
         };
 
         fetchUsuario();
-        console.log(usuario);
-
     }, []);
 
     return { usuario, loadingUsuario };
