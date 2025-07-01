@@ -3,11 +3,16 @@
   "buyTicket": "Comprar tiquete",
   "originAirport": "Salida aeropuerto",
   "departureLocal": "Salida en tu zona horaria",
+  "arrivalLocal": "Llegada en tu zona horaria",
   "destination": "Destino",
   "arrivalDestination": "Llegada destino",
   "authTokenUnavailable": "Token de autenticación no disponible.",
   "purchaseSuccess": "Compra realizada con éxito.",
   "purchaseError": "No se pudo completar la compra.",
-  "purchaseErrorLog": "Error al comprar tiquete:"
+  "purchaseErrorLog": "Error al comprar tiquete:",
+  "purchasedAt": "Comprado el",
+  "loadingFlights": "Cargando tus vuelos...",
+  "myFlights": "Mis vuelos",
+  "noPurchasedFlights": "Aún no has comprado ningún vuelo."
 }
 

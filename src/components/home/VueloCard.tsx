@@ -49,7 +49,7 @@ export const VueloCard = ({ vuelo, zonaUsuario, onComprar }: Props) => {
                         {t("arrivalDestination")}: {llegadaDestino}
                     </p>
                     <p className="text-xs text-gray-500">
-                        {t("departureLocal")}: {llegadaUsuario}
+                        {t("arrivalLocal")}: {llegadaUsuario}
                     </p>
                 </div>
             </div>
