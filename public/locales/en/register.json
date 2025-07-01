@@ -5,5 +5,7 @@
   "name": "Name",
   "email": "Email",
   "password": "Password",
-  "submit": "Register"
+  "submit": "Register",
+  "spanish": "Spanish",
+  "english": "English"
 }

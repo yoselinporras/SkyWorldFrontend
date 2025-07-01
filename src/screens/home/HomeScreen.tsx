@@ -10,7 +10,7 @@ const HomeScreen = () => {
     const { usuario, loadingUsuario } = useUsuario();
     const { vuelos, loadingVuelos } = useVuelos();
     const [zonaUsuario, setZonaUsuario] = useState("America/Costa_Rica");
-    const {compras, loadingCompra,errorCompra, mensajeExito}=useCompras();
+    const {compras, loadingCompra}=useCompras();
     const { t } = useTranslation("homeScreen");
 
     return (
@@ -34,8 +34,6 @@ const HomeScreen = () => {
                 ))
             )}
              {loadingCompra && <p className="text-blue-500 text-center mt-4">{t("processingPurchase")}</p>}
-            {errorCompra && <p className="text-red-500 text-center mt-4">{errorCompra}</p>}
-            {mensajeExito && <p className="text-green-600 text-center mt-4">{mensajeExito}</p>}
         </div>
     );
 };

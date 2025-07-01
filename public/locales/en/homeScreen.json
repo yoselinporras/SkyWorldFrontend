@@ -3,6 +3,5 @@
   "welcome": "Welcome",
   "availableFlights": "Available flights",
   "processingPurchase": "Processing purchase",
-  "noFlightsAvailable": "No flights available",
-  "userTimezone": "User time zone:"
+  "noFlightsAvailable": "No flights available"
 }

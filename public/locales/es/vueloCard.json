@@ -1,7 +1,13 @@
 {
-  "originAirport": "Aeropuerto origen",
+  "AirWorld": "AirWorld",
+  "buyTicket": "Comprar tiquete",
+  "originAirport": "Salida aeropuerto",
+  "departureLocal": "Salida en tu zona horaria",
   "destination": "Destino",
-  "departureUTC": "Horario UTC aeropuerto",
-  "departureLocal": "Horario en tu zona",
-  "buyTicket": "Comprar tiquete"
+  "arrivalDestination": "Llegada destino",
+  "authTokenUnavailable": "Token de autenticación no disponible.",
+  "purchaseSuccess": "Compra realizada con éxito.",
+  "purchaseError": "No se pudo completar la compra.",
+  "purchaseErrorLog": "Error al comprar tiquete:"
 }
+

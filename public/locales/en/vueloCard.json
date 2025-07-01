@@ -1,7 +1,12 @@
 {
+  "AirWorld": "AirWorld",
+  "buyTicket": "Buy ticket",
   "originAirport": "Departure airport",
-  "destination": "Destination",
-  "departureUTC": "Airport UTC time",
   "departureLocal": "Time in your timezone",
-  "buyTicket": "Buy ticket"
+  "destination": "Destination",
+  "arrivalDestination": "Arrival destination",
+  "authTokenUnavailable": "Authentication token not available.",
+  "purchaseSuccess": "Purchase completed successfully.",
+  "purchaseError": "Could not complete the purchase.",
+  "purchaseErrorLog": "Error purchasing ticket:"
 }

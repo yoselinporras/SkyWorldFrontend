@@ -27,10 +27,10 @@ export const registrarCompra = async (
     usuarioId: string,
     vueloId: string,
     token: string | null
-): Promise<{ mensaje: string }> => {
+): Promise<{ code: string }> => {
     const payload: CompraPayload = { usuarioId, vueloId };
 
-    return fetchJson<{ mensaje: string }>(COMPRAS_URL, token, {
+    return fetchJson<{ code: string }>(COMPRAS_URL, token, {
         method: "POST",
         body: JSON.stringify(payload),
     });

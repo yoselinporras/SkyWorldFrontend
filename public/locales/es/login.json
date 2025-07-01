@@ -2,5 +2,7 @@
   "title": "Iniciar sesión",
   "email": "Correo",
   "password": "Contraseña",
-  "submit": "Iniciar sesión"
+  "submit": "Iniciar sesión",
+  "spanish": "Español",
+  "english": "Inglés"
 }
