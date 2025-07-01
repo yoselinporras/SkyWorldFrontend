@@ -3,10 +3,15 @@
   "buyTicket": "Buy ticket",
   "originAirport": "Departure airport",
   "departureLocal": "Time in your timezone",
+  "arrivalLocal": "Arrival in your timezone",
   "destination": "Destination",
   "arrivalDestination": "Arrival destination",
   "authTokenUnavailable": "Authentication token not available.",
   "purchaseSuccess": "Purchase completed successfully.",
   "purchaseError": "Could not complete the purchase.",
-  "purchaseErrorLog": "Error purchasing ticket:"
+  "purchaseErrorLog": "Error purchasing ticket:",
+  "purchasedAt": "Purchased at",
+  "loadingFlights": "Loading your flights...",
+  "myFlights": "My Flights",
+  "noPurchasedFlights": "You haven't purchased any flights yet."
 }

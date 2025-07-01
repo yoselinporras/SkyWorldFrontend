@@ -16,10 +16,10 @@ const HomeScreen = () => {
     const { t } = useTranslation("homeScreen");
     const { cerrarSesion } = useCerrarSesion();
 
-    if (!loadingUsuario || !usuario) {
-        cerrarSesion();
-        return <Navigate to="/login" replace />;
-    }
+    // if (!loadingUsuario || !usuario) {
+    //     cerrarSesion();
+    //     return <Navigate to="/login" replace />;
+    // }
 
     return (
         <>

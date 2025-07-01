@@ -59,7 +59,7 @@ const Navbar = () => {
           </button>
           <button
             onClick={cerrarSesion}
-            title="Cerrar sesión"
+            title={t("logout")}
             className="text-blue-900 hover:text-red-600 transition"
           >
             <LogOut className="w-5 h-5" />
@@ -118,7 +118,7 @@ const Navbar = () => {
               cerrarSesion();
               setMenuAbierto(false);
             }}
-            title="Cerrar sesión"
+            title={t("logout")}
             className="text-blue-900 hover:text-red-600 transition flex items-center gap-2"
           >
             <LogOut className="w-4 h-4" /> {t("logout")}
