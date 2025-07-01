@@ -32,7 +32,7 @@ const RegisterScreen = () => {
             : "bg-white text-blue-900 border border-blue-900"
             }`}
         >
-          Español
+           {t("spanish")}
         </button>
         <button
           onClick={() => changeLanguage("en")}
@@ -40,7 +40,7 @@ const RegisterScreen = () => {
             : "bg-white text-blue-900 border border-blue-900"
             }`}
         >
-          English
+          {t("english")}
         </button>
       </div>
       <div className="w-full max-w-md p-6 sm:p-8 rounded-2xl shadow-2xl space-y-5 text-center relative z-10 bg-white/10 backdrop-blur-lg">

@@ -1,0 +1,19 @@
+{
+  "userTimezone": "Zona horaria del usuario:",
+  "costa_rica": "Costa Rica (UTC-06:00)",
+  "united_states": "Estados Unidos (UTC-05:00)",
+  "mexico": "México (UTC-06:00)",
+  "colombia": "Colombia (UTC-05:00)",
+  "argentina": "Argentina (UTC-03:00)",
+  "brazil": "Brasil (UTC-03:00)",
+  "united_kingdom": "Reino Unido (UTC+00:00)",
+  "spain": "España (UTC+01:00)",
+  "france": "Francia (UTC+01:00)",
+  "italy": "Italia (UTC+01:00)",
+  "germany": "Alemania (UTC+01:00)",
+  "india": "India (UTC+05:30)",
+  "china": "China (UTC+08:00)",
+  "japan": "Japón (UTC+09:00)",
+  "south_korea": "Corea del Sur (UTC+09:00)",
+  "australia": "Australia (UTC+10:00)"
+}

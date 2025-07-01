@@ -25,8 +25,12 @@ export const VueloCard = ({ vuelo, zonaUsuario, onComprar }: Props) => {
                 <div className="text-left space-y-1 text-blue-900 w-full sm:w-1/3">
                     <h3 className="text-lg font-bold uppercase">{vuelo.origen.pais}</h3>
                     <p className="font-medium text-gray-700">{vuelo.origen.aeropuerto}</p>
-                    <p className="text-xs text-gray-500">Salida aeropuerto: {salidaOrigen}</p>
-                    <p className="text-xs text-gray-500">Salida en tu zona horaria: {salidaUsuario}</p>
+                    <p className="text-xs text-gray-500">
+                        {t("originAirport")}: {salidaOrigen}
+                    </p>
+                    <p className="text-xs text-gray-500">
+                        {t("departureLocal")}: {salidaUsuario}
+                    </p>
                 </div>
 
                 {/* Avión */}
@@ -41,8 +45,12 @@ export const VueloCard = ({ vuelo, zonaUsuario, onComprar }: Props) => {
                 <div className="text-right space-y-1 text-blue-900 w-full sm:w-1/3">
                     <h3 className="text-lg font-bold uppercase">{vuelo.destino.pais}</h3>
                     <p className="font-medium text-gray-700">{vuelo.destino.aeropuerto}</p>
-                    <p className="text-xs text-gray-500">Llegada destino: {llegadaDestino}</p>
-                    <p className="text-xs text-gray-500">Llegada en tu zona horaria: {llegadaUsuario}</p>
+                    <p className="text-xs text-gray-500">
+                        {t("arrivalDestination")}: {llegadaDestino}
+                    </p>
+                    <p className="text-xs text-gray-500">
+                        {t("departureLocal")}: {llegadaUsuario}
+                    </p>
                 </div>
             </div>
 

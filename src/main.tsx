@@ -3,9 +3,14 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import { Router } from './Router'
 import './i18n';
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Router />
+    <>
+      <Router />
+      <ToastContainer position="top-center" autoClose={3000} />
+    </>
   </StrictMode>,
 )
