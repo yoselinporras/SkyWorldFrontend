@@ -29,6 +29,8 @@ const LoginForm = ({
           value={correo}
           onChange={(e) => onCorreoChange(e.target.value)}
           required
+          maxLength={100}
+          inputMode="email"
           className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
       </div>
@@ -42,6 +44,7 @@ const LoginForm = ({
           value={contrasena}
           onChange={(e) => onContrasenaChange(e.target.value)}
           required
+          // minLength={8}
           className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
       </div>

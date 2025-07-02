@@ -31,6 +31,9 @@ const RegisterForm = ({
           value={nombre}
           onChange={(e) => onNombreChange(e.target.value)}
           required
+          pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,50}$"
+          title={t("titleName")}
+          maxLength={50}
           className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
       </div>
@@ -40,6 +43,8 @@ const RegisterForm = ({
           type="email"
           value={correo}
           onChange={(e) => onCorreoChange(e.target.value)}
+          maxLength={100}
+          inputMode="email"
           required
           className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
@@ -51,6 +56,10 @@ const RegisterForm = ({
           value={contrasena}
           onChange={(e) => onContrasenaChange(e.target.value)}
           required
+          minLength={8}
+          maxLength={100}
+          pattern="^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$"
+          title={t("titlePassword")}
           className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
       </div>

@@ -25,9 +25,14 @@ export const useLogin = () => {
         }
     };
 
+    const goToRegister = () => {
+        navigate("/"); // Redirige al register
+    };
+
     const handleVerifyOtp = async (otpCode: string) => {
         try {
-            await verifyOtp(token, otpCode);
+            const otpSinEspacios = otpCode.replace(/\s/g, "");
+            await verifyOtp(token, otpSinEspacios);
             setMensaje(t("loginSuccess"));
             navigate("/home"); // Redirige al Home
         } catch (err) {
@@ -40,6 +45,7 @@ export const useLogin = () => {
         mensaje,
         mostrarOtp,
         handleLogin,
+        goToRegister,
         handleVerifyOtp
     };
 };

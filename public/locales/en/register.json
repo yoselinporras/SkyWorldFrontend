@@ -1,5 +1,7 @@
 {
   "title": "Register",
+  "titleName": "The name must only contain letters and spaces (minimum 2 characters).",
+  "titlePassword": "Must contain at least 8 characters, including letters and numbers.",
   "goToLogin": "Already have an account? Log in here",
   "goToLoginQR": "Go to Login",
   "name": "Name",

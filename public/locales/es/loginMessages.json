@@ -1,7 +1,7 @@
 {
   "starting": "Iniciando sesión...",
   "enterOtp": "Ingresa el OTP generado en tu app",
-  "loginError": "Error en el login",
+  "loginError": "Error al iniciar sesión",
   "loginSuccess": "Login exitoso. Redirigiendo...",
   "invalidOtp": "OTP inválido"
 }
