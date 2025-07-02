@@ -50,6 +50,7 @@ export const LoginScreen = () => {
                     {t("english")}
                 </button>
             </div>
+
             <div className="w-full max-w-md p-6 sm:p-8 rounded-2xl shadow-2xl space-y-5 text-center relative z-10 bg-white/10 backdrop-blur-lg">
                 <div className="flex justify-center mb-4">
                     <img src={logo} alt="Logo" className="h-[120px] w-auto" />

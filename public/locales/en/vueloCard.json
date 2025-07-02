@@ -13,5 +13,6 @@
   "purchasedAt": "Purchased at",
   "loadingFlights": "Loading your flights...",
   "myFlights": "My Flights",
-  "noPurchasedFlights": "You haven't purchased any flights yet."
+  "noPurchasedFlights": "You haven't purchased any flights yet.",
+  "price": "Cost of the flight"
 }

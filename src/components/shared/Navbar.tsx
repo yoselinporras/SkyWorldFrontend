@@ -18,7 +18,6 @@ const Navbar = () => {
   return (
     <nav className="w-full bg-white/80 backdrop-blur-md shadow-md px-6 py-3 z-50 relative">
       <div className="flex items-center justify-between">
-        {/* Logo + navegación (escondido en móvil) */}
         <div className="flex items-center gap-6">
           <img src={logo} alt="Logo" className="h-10 w-auto" />
           <div className="hidden md:flex gap-4">
@@ -37,7 +36,6 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Menú derecho (idiomas y cerrar sesión) */}
         <div className="hidden md:flex items-center gap-3">
           <button
             onClick={() => changeLanguage("es")}
@@ -66,7 +64,6 @@ const Navbar = () => {
           </button>
         </div>
 
-        {/* Botón hamburguesa visible solo en móvil */}
         <div className="md:hidden">
           <button onClick={() => setMenuAbierto(!menuAbierto)}>
             <Menu className="w-6 h-6 text-blue-900" />
@@ -74,7 +71,7 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Menú desplegable en móvil */}
+      {/* nav telefono */}
       {menuAbierto && (
         <div className="md:hidden mt-4 flex flex-col gap-3 text-sm bg-white/90 p-4 rounded-lg shadow-lg">
           <button
@@ -88,7 +85,7 @@ const Navbar = () => {
           </button>
           <button
             onClick={() => {
-              navigate("/acerca");
+              navigate("/misVuelos");
               setMenuAbierto(false);
             }}
             className="text-blue-900 font-semibold hover:text-blue-700 transition"

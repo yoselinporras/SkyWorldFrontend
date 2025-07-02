@@ -13,6 +13,6 @@
   "purchasedAt": "Comprado el",
   "loadingFlights": "Cargando tus vuelos...",
   "myFlights": "Mis vuelos",
-  "noPurchasedFlights": "Aún no has comprado ningún vuelo."
+  "noPurchasedFlights": "Aún no has comprado ningún vuelo.",
+  "price": "Costo del vuelo"
 }
-

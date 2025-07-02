@@ -33,7 +33,6 @@ export const VueloCard = ({ vuelo, zonaUsuario, onComprar }: Props) => {
                     </p>
                 </div>
 
-                {/* Avión */}
                 <div className="text-center text-blue-800 w-full sm:w-1/3">
                     <img src={avion} alt="avion" className="h-[55px] w-auto" />
                     <p className="text-xs text-gray-600 mt-1 font-semibold">
@@ -41,7 +40,7 @@ export const VueloCard = ({ vuelo, zonaUsuario, onComprar }: Props) => {
                     </p>
                 </div>
 
-                {/* Destino */}
+                {/* Llegada */}
                 <div className="text-right space-y-1 text-blue-900 w-full sm:w-1/3">
                     <h3 className="text-lg font-bold uppercase">{vuelo.destino.pais}</h3>
                     <p className="font-medium text-gray-700">{vuelo.destino.aeropuerto}</p>

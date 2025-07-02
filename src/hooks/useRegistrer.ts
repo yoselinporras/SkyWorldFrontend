@@ -32,7 +32,7 @@ export const useRegister = () => {
     };
 
     const goToLogin = () => {
-        navigate("/login"); // Redirige al login
+        navigate("/login");
     };
 
     return {

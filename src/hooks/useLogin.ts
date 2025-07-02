@@ -14,8 +14,8 @@ export const useLogin = () => {
         setMensaje(t("starting"));
         try {
             const res = await login(correo, contrasena);
-            setToken(res.tempToken); // Guarda en el estado
-            localStorage.setItem("token", res.tempToken); // Guarda en localStorage para uso posterior
+            setToken(res.tempToken);
+            localStorage.setItem("token", res.tempToken);
             localStorage.setItem("correo", correo);
             setMostrarOtp(true); // Muestra el form de OTP
             setMensaje(t("enterOtp"));
@@ -26,7 +26,7 @@ export const useLogin = () => {
     };
 
     const goToRegister = () => {
-        navigate("/"); // Redirige al register
+        navigate("/");
     };
 
     const handleVerifyOtp = async (otpCode: string) => {
@@ -34,7 +34,7 @@ export const useLogin = () => {
             const otpSinEspacios = otpCode.replace(/\s/g, "");
             await verifyOtp(token, otpSinEspacios);
             setMensaje(t("loginSuccess"));
-            navigate("/home"); // Redirige al Home
+            navigate("/home");
         } catch (err) {
             console.error(err);
             setMensaje(t("invalidOtp"));
