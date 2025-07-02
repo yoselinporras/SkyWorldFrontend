@@ -8,8 +8,18 @@ i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
+    supportedLngs: ['es', 'en'],
     fallbackLng: 'en',
-    ns: ['login','register','otp',"loginMessages","hoockRegistrer","vueloCard"],
+    ns: ['login',
+      'register',
+      'otp',
+      'messagesLogin',
+      'hoockRegistrer',
+      'vueloCard',
+      'homeScreen',
+      'navbar',
+      'zonasHorarias'
+    ],
     defaultNS: 'register',
     backend: {
       loadPath: '/locales/{{lng}}/{{ns}}.json'
