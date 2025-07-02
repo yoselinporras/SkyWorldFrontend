@@ -8,7 +8,7 @@ export const useLogin = () => {
     const [mensaje, setMensaje] = useState<string>("");
     const [mostrarOtp, setMostrarOtp] = useState<boolean>(false);
     const navigate = useNavigate();
-    const { t } = useTranslation("loginMessages");
+    const { t } = useTranslation("messagesLogin");
 
     const handleLogin = async (correo: string, contrasena: string) => {
         setMensaje(t("starting"));
@@ -18,7 +18,7 @@ export const useLogin = () => {
             localStorage.setItem("token", res.tempToken);
             localStorage.setItem("correo", correo);
             setMostrarOtp(true); // Muestra el form de OTP
-            setMensaje(t("enterOtp"));
+            setMensaje(t("enterOTP"));
         } catch (err) {
             console.error(err);
             setMensaje(t("loginError"));
