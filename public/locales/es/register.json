@@ -1,5 +1,7 @@
 {
   "title": "Registro",
+  "titleName": "El nombre solo debe contener letras y espacios (mínimo 2 caracteres).",
+  "titlePassword": "Debe contener al menos 8 caracteres, incluyendo letras y números.",
   "goToLogin": "¿Ya tienes cuenta? Inicia sesión aquí",
   "goToLoginQR": "Ir a Iniciar Sesión",
   "name": "Nombre",

@@ -26,7 +26,6 @@ export const useCompras = () => {
             } else {
                 toast.success(t("purchaseSuccess"));
             }
-            // toast.success(res.mensaje || t("purchaseSuccess"));
         } catch (error: any) {
             console.error(t("purchaseErrorLog"), error);
             const errorKey = error.code || null;
@@ -35,8 +34,6 @@ export const useCompras = () => {
             } else {
                 toast.error(t("purchaseError"));
             }
-
-            // toast.error(error.message || t("purchaseError"));
         } finally {
             setLoadingCompra(false);
         }

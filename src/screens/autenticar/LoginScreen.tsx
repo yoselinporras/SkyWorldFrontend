@@ -11,7 +11,7 @@ export const LoginScreen = () => {
     const [contrasena, setContrasena] = useState<string>("");
     const [otpCode, setOtpCode] = useState<string>("");
 
-    const { mensaje, mostrarOtp, handleLogin, handleVerifyOtp } = useLogin();
+    const { mensaje, mostrarOtp, handleLogin, goToRegister, handleVerifyOtp } = useLogin();
 
     const { t, i18n } = useTranslation("login");
     const changeLanguage = (lng: string) => {
@@ -56,13 +56,22 @@ export const LoginScreen = () => {
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-bold text-blue-900 mb-2">{t("title")}</h2>
                 {!mostrarOtp ? (
-                    <LoginForm
-                        correo={correo}
-                        contrasena={contrasena}
-                        onCorreoChange={setCorreo}
-                        onContrasenaChange={setContrasena}
-                        onSubmit={onLoginSubmit}
-                    />
+                    <>
+                        <LoginForm
+                            correo={correo}
+                            contrasena={contrasena}
+                            onCorreoChange={setCorreo}
+                            onContrasenaChange={setContrasena}
+                            onSubmit={onLoginSubmit}
+                        />
+                        <button
+                            onClick={goToRegister}
+                            className="mt-2 text-indigo-600 hover:underline text-sm"
+                            type="button"
+                        >
+                            {t("goToRegister")}
+                        </button>
+                    </>
                 ) : (
                     <OtpForm
                         otpCode={otpCode}

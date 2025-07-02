@@ -17,7 +17,12 @@ const OtpForm = ({ otpCode, onOtpChange, onSubmit }: OtpFormProps) => {
         <input
           type="text"
           value={otpCode}
-          onChange={(e) => onOtpChange(e.target.value)}
+          onChange={(e) => {
+            let value = e.target.value.replace(/\D/g, ""); 
+            if (value.length > 6) value = value.slice(0, 6); 
+            const formatted = value.replace(/(\d{3})(\d{0,3})/, "$1 $2").trim(); // Formato 3 3
+            onOtpChange(formatted);
+          }}
           required
           className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
