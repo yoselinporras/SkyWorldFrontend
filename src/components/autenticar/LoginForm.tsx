@@ -44,7 +44,6 @@ const LoginForm = ({
           value={contrasena}
           onChange={(e) => onContrasenaChange(e.target.value)}
           required
-          // minLength={8}
           className="w-full rounded-md border border-gray-300 p-2 focus:border-orange-500 focus:ring-2 focus:ring-orange-300 focus:outline-none transition"
         />
       </div>

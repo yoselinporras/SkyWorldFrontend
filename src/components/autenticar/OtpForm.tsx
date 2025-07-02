@@ -3,12 +3,12 @@ import { useTranslation } from "react-i18next";
 
 interface OtpFormProps {
   otpCode: string;
-  onOtpChange: (val: string) => void;
+  onOtpChange: (val: string) => void; //cambio del código OTP
   onSubmit: (e: React.FormEvent<HTMLFormElement>) => void;
 }
 
 const OtpForm = ({ otpCode, onOtpChange, onSubmit }: OtpFormProps) => {
-  const { t } = useTranslation("otp"); // Usa el namespace 'otp'
+  const { t } = useTranslation("otp");
 
   return (
     <form onSubmit={onSubmit} className="space-y-5 text-left">
@@ -18,9 +18,9 @@ const OtpForm = ({ otpCode, onOtpChange, onSubmit }: OtpFormProps) => {
           type="text"
           value={otpCode}
           onChange={(e) => {
-            let value = e.target.value.replace(/\D/g, ""); 
-            if (value.length > 6) value = value.slice(0, 6); 
-            const formatted = value.replace(/(\d{3})(\d{0,3})/, "$1 $2").trim(); // Formato 3 3
+            let value = e.target.value.replace(/\D/g, "");//solo entran numeros
+            if (value.length > 6) value = value.slice(0, 6);
+            const formatted = value.replace(/(\d{3})(\d{0,3})/, "$1 $2").trim(); //da el formato del otp
             onOtpChange(formatted);
           }}
           required
